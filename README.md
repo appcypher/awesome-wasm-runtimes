@@ -16,6 +16,7 @@ This repo contains a list of virtual machines and tools that execute the WebAsse
 - [FDVM](#fdvm) <sup><sup>:sleeping:</sup></sup></br>
 - [Fizzy](#fizzy) <sup><sup>:rocket:</sup></sup></br>
 - [GraalWASM](#graalwasm) <sup><sup>:rocket:</sup></sup></br>
+- [h0-wasm](#h0-wasm) <sup><sup>:rocket:</sup></sup></br>
 - [Happy New Moon With Report](#happy-new-moon-with-report) <sup><sup>:rocket:</sup></sup></br>
 - [inNative](#innative) <sup><sup>:rocket:</sup></sup></br>
 - [Life](#life) <sup><sup>:sleeping:</sup></sup></br>
@@ -552,6 +553,60 @@ GraalWasm is a WebAssembly engine implemented in the GraalVM. It can interpret a
         <td>Linux</td>
         <td>macOS</td>
         <td>Windows</td>
+    </tr>
+    </table>
+
+## <a name="h0-wasm"></a>[h0-wasm](https://github.com/h0lang/h0-wasm) <sup>[top⇈](#contents)</sup>
+
+> A partial WebAssembly interpreter and CLI written in H0, with limited WASI `fd_write` support.
+
+* **Languages written in**
+
+    <table>
+    <tr>
+        <td>H0</td>
+    </tr>
+    </table>
+
+* **Compiler framework**
+
+    - `N/A`
+
+* **Compilation / Execution modes**
+
+    <table>
+    <tr>
+        <td>Interpreted</td>
+    </tr>
+    </table>
+
+* **Interoperability with other languages**
+
+    - `N/A`
+
+* **Non-MVP features supported**
+
+    - `N/A`
+
+* **Host APIs supported**
+
+    - `wasi_snapshot_preview1.fd_write`
+    - `env.print_i32` / `env.print_i64`
+
+* **Non-web standards**
+
+    - WASI Preview 1 (`fd_write` only)
+
+* **Used by**
+
+    - `N/A`
+
+* **Platforms supported**
+
+    <table>
+    <tr>
+        <td>Linux (x64)</td>
+        <td>Windows (x64)</td>
     </tr>
     </table>
 
