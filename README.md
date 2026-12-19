@@ -22,6 +22,7 @@ This repo contains a list of virtual machines and tools that execute the WebAsse
 - [Lucet](#lucet) <sup><sup>:rocket:</sup></sup></br>
 - [wasm3](#wasm3) <sup><sup>:rocket:</sup></sup></br>
 - [Motor](#motor) <sup><sup>:sleeping:</sup></sup></br>
+- [PXA](#pxa) <sup><sup>:rocket:</sup></sup></br>
 - [py-wasm](#py-wasm) <sup><sup>:sleeping:</sup></sup></br>
 - [Serverless Wasm](#serverless-wasm) <sup><sup>:sleeping:</sup></sup></br>
 - [Swam](#swam) <sup><sup>:rocket:</sup></sup></br>
@@ -964,6 +965,65 @@ Happy New Moon with Report is an open-source implementation of WebAssembly writt
     <tr>
         <td>Linux</td>
         <td>macOS</td>
+    </tr>
+    </table>
+
+
+## <a name="pxa"></a>[PXA](https://github.com/SmartArduino/pxa-system) <sup>[top⇈](#contents)</sup>
+> PXA (Portable eXecutable Application) is an app system for ESP32-class devices. It embeds [WAMR](#wamr) and adds signed app packages, per-app permissions, app lifecycle, UI and device services around it.
+
+* **Languages written in**
+
+    <table>
+    <tr>
+        <td>C</td>
+        <td>C++</td>
+    </tr>
+    </table>
+
+* **Compiler framework**
+
+    <table>
+    <tr>
+        <td>WAMR (wamrc / LLVM)</td>
+    </tr>
+    </table>
+
+
+* **Compilation / Execution modes**
+
+    <table>
+    <tr>
+        <td>Interpreted</td>
+        <td>AOT-Modules</td>
+    </tr>
+    </table>
+
+* **Interoperability with other languages**
+
+    - [C++ guest SDK](https://github.com/SmartArduino/pxa-system/tree/main/sdk/guest-cpp) for writing apps
+
+* **Host APIs supported**
+
+    - PXA services (UI, storage, network, audio and others), granted per app
+
+* **Non-web standards**
+
+    - [x] WASI (a subset of preview1)
+
+* **Used by**
+
+    - [pxa-workspace](https://github.com/SmartArduino/pxa-workspace)
+    - [pxa-apps](https://github.com/SmartArduino/pxa-apps)
+
+* **Platforms supported**
+
+    <table>
+    <tr>
+        <td>ESP32-S3</td>
+        <td>ESP32-P4</td>
+        <td>ESP32-S31</td>
+        <td>Desktop simulator</td>
     </tr>
     </table>
 
