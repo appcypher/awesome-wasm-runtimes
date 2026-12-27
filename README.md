@@ -2481,3 +2481,8 @@ Happy New Moon with Report is an open-source implementation of WebAssembly writt
 
 
 To the extent possible under law, [Steve Akinyemi](https://github.com/appcypher) has waived all copyright and related or neighboring rights to this work.
+
+
+## Tools
+
+- [BloodKit](https://github.com/z99wE/BloodKit) - Blood-language to npm toolkit: packages Blood code as WebAssembly with JS/TS bindings, ABI compatibility checks, Vite integration and CI release validation.
